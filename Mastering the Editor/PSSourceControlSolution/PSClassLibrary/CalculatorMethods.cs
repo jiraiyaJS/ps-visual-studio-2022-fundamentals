@@ -24,13 +24,9 @@
 		{
 			Console.WriteLine("Dividing {0} divided by {1}", x, y);
 			if (y == 0)
-			{
 				return 0;
-			}
 			else
-			{
 				return x / y;
-			}
 		}
 
 	}
